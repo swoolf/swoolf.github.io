@@ -1,0 +1,599 @@
+current directory: /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ext/nokogiri
+/usr/local/opt/ruby/bin/ruby -I /usr/local/Cellar/ruby/3.0.1/lib/ruby/3.0.0 -r ./siteconf20221215-9947-ope9vq.rb extconf.rb
+checking if the C compiler accepts ... no
+checking if the C compiler accepts -Wno-error=unused-command-line-argument-hard-error-in-future... no
+Building nokogiri using packaged libraries.
+Using mini_portile version 2.1.0
+checking for iconv.h... yes
+checking for gzdopen() in -lz... yes
+checking for iconv using --with-opt-* flags... yes
+************************************************************************
+IMPORTANT NOTICE:
+
+Building Nokogiri with a packaged version of libxml2-2.9.4
+with the following patches applied:
+	- 0001-Fix-comparison-with-root-node-in-xmlXPathCmpNodes.patch
+	- 0002-Fix-XPointer-paths-beginning-with-range-to.patch
+	- 0003-Disallow-namespace-nodes-in-XPointer-ranges.patch
+
+Team Nokogiri will keep on doing their best to provide security
+updates in a timely manner, but if this is a concern for you and want
+to use the system library instead; abort this installation process and
+reinstall nokogiri as follows:
+
+    gem install nokogiri -- --use-system-libraries
+        [--with-xml2-config=/path/to/xml2-config]
+        [--with-xslt-config=/path/to/xslt-config]
+
+If you are using Bundler, tell it to use the option:
+
+    bundle config build.nokogiri --use-system-libraries
+    bundle install
+
+Note, however, that nokogiri is not fully compatible with arbitrary
+versions of libxml2 provided by OS/package vendors.
+************************************************************************
+Extracting libxml2-2.9.4.tar.gz into tmp/x86_64-apple-darwin19/ports/libxml2/2.9.4... OK
+Running git apply with /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/patches/libxml2/0001-Fix-comparison-with-root-node-in-xmlXPathCmpNodes.patch... OK
+Running git apply with /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/patches/libxml2/0002-Fix-XPointer-paths-beginning-with-range-to.patch... OK
+Running git apply with /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/patches/libxml2/0003-Disallow-namespace-nodes-in-XPointer-ranges.patch... OK
+Running 'configure' for libxml2 2.9.4... OK
+Running 'compile' for libxml2 2.9.4... OK
+Running 'install' for libxml2 2.9.4... OK
+Activating libxml2 2.9.4 (from /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ports/x86_64-apple-darwin19/libxml2/2.9.4)...
+************************************************************************
+IMPORTANT NOTICE:
+
+Building Nokogiri with a packaged version of libxslt-1.1.29
+with the following patches applied:
+	- 0001-Fix-heap-overread-in-xsltFormatNumberConversion.patch
+	- 0002-Check-for-integer-overflow-in-xsltAddTextString.patch
+
+Team Nokogiri will keep on doing their best to provide security
+updates in a timely manner, but if this is a concern for you and want
+to use the system library instead; abort this installation process and
+reinstall nokogiri as follows:
+
+    gem install nokogiri -- --use-system-libraries
+        [--with-xml2-config=/path/to/xml2-config]
+        [--with-xslt-config=/path/to/xslt-config]
+
+If you are using Bundler, tell it to use the option:
+
+    bundle config build.nokogiri --use-system-libraries
+    bundle install
+************************************************************************
+Extracting libxslt-1.1.29.tar.gz into tmp/x86_64-apple-darwin19/ports/libxslt/1.1.29... OK
+Running git apply with /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/patches/libxslt/0001-Fix-heap-overread-in-xsltFormatNumberConversion.patch... OK
+Running git apply with /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/patches/libxslt/0002-Check-for-integer-overflow-in-xsltAddTextString.patch... OK
+Running 'configure' for libxslt 1.1.29... OK
+Running 'compile' for libxslt 1.1.29... OK
+Running 'install' for libxslt 1.1.29... OK
+Activating libxslt 1.1.29 (from /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ports/x86_64-apple-darwin19/libxslt/1.1.29)...
+checking for -llzma... yes
+checking for xmlParseDoc() in libxml/parser.h... yes
+checking for xsltParseStylesheetDoc() in libxslt/xslt.h... yes
+checking for exsltFuncRegister() in libexslt/exslt.h... yes
+checking for xmlHasFeature()... yes
+checking for xmlFirstElementChild()... yes
+checking for xmlRelaxNGSetParserStructuredErrors()... yes
+checking for xmlRelaxNGSetParserStructuredErrors()... yes
+checking for xmlRelaxNGSetValidStructuredErrors()... yes
+checking for xmlSchemaSetValidStructuredErrors()... yes
+checking for xmlSchemaSetParserStructuredErrors()... yes
+creating Makefile
+
+current directory: /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ext/nokogiri
+make DESTDIR\= clean
+
+current directory: /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ext/nokogiri
+make DESTDIR\=
+compiling html_document.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from html_document.c:1:
+In file included from ./html_document.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+html_document.c:148:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)doc->type);
+         ~~~~~~~ ^~~~~~~~~~~~~~~
+3 warnings generated.
+compiling html_element_description.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from html_element_description.c:1:
+In file included from ./html_element_description.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling html_entity_lookup.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from html_entity_lookup.c:1:
+In file included from ./html_entity_lookup.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+html_entity_lookup.c:18:21: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  args[0] = INT2NUM((long)desc->value);
+            ~~~~~~~ ^~~~~~~~~~~~~~~~~
+3 warnings generated.
+compiling html_sax_parser_context.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from html_sax_parser_context.c:1:
+In file included from ./html_sax_parser_context.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling html_sax_push_parser.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from html_sax_push_parser.c:1:
+In file included from ./html_sax_push_parser.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling nokogiri.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from nokogiri.c:1:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_attr.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_attr.c:1:
+In file included from ./xml_attr.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_attribute_decl.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_attribute_decl.c:1:
+In file included from ./xml_attribute_decl.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_attribute_decl.c:13:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)node->atype);
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~
+3 warnings generated.
+compiling xml_cdata.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_cdata.c:1:
+In file included from ./xml_cdata.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_comment.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_comment.c:1:
+In file included from ./xml_comment.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_document.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_document.c:1:
+In file included from ./xml_document.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_document.c:46:25: warning: incompatible pointer types passing 'int (xmlNodePtr, xmlNodePtr, xmlDocPtr)' (aka 'int (struct _xmlNode *, struct _xmlNode *, struct _xmlDoc *)') to parameter of type 'st_foreach_callback_func *' (aka 'int (*)(unsigned long, unsigned long, unsigned long)') [-Wincompatible-pointer-types]
+  st_foreach(node_hash, dealloc_node_i, (st_data_t)doc);
+                        ^~~~~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/st.h:141:57: note: passing argument to parameter here
+int rb_st_foreach(st_table *, st_foreach_callback_func *, st_data_t);
+                                                        ^
+3 warnings generated.
+compiling xml_document_fragment.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_document_fragment.c:1:
+In file included from ./xml_document_fragment.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_dtd.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_dtd.c:1:
+In file included from ./xml_dtd.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_element_content.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_element_content.c:1:
+In file included from ./xml_element_content.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_element_content.c:32:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)elem->type);
+         ~~~~~~~ ^~~~~~~~~~~~~~~~
+xml_element_content.c:77:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)elem->ocur);
+         ~~~~~~~ ^~~~~~~~~~~~~~~~
+4 warnings generated.
+compiling xml_element_decl.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_element_decl.c:1:
+In file included from ./xml_element_decl.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_element_decl.c:15:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)node->etype);
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~
+3 warnings generated.
+compiling xml_encoding_handler.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_encoding_handler.c:1:
+In file included from ./xml_encoding_handler.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_entity_decl.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_entity_decl.c:1:
+In file included from ./xml_entity_decl.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_entity_reference.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_entity_reference.c:1:
+In file included from ./xml_entity_reference.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_io.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_io.c:1:
+In file included from ./xml_io.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_io.c:20:22: warning: incompatible pointer types passing 'VALUE (VALUE *)' (aka 'unsigned long (unsigned long *)') to parameter of type 'VALUE (*)(VALUE)' (aka 'unsigned long (*)(unsigned long)') [-Wincompatible-pointer-types]
+  string = rb_rescue(read_check, (VALUE)args, read_failed, 0);
+                     ^~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/iterator.h:50:24: note: passing argument to parameter here
+VALUE rb_rescue(VALUE(*)(VALUE),VALUE,VALUE(*)(VALUE,VALUE),VALUE);
+                       ^
+xml_io.c:20:47: warning: incompatible pointer types passing 'VALUE (void)' (aka 'unsigned long (void)') to parameter of type 'VALUE (*)(VALUE, VALUE)' (aka 'unsigned long (*)(unsigned long, unsigned long)') [-Wincompatible-pointer-types]
+  string = rb_rescue(read_check, (VALUE)args, read_failed, 0);
+                                              ^~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/iterator.h:50:46: note: passing argument to parameter here
+VALUE rb_rescue(VALUE(*)(VALUE),VALUE,VALUE(*)(VALUE,VALUE),VALUE);
+                                             ^
+xml_io.c:46:20: warning: incompatible pointer types passing 'VALUE (VALUE *)' (aka 'unsigned long (unsigned long *)') to parameter of type 'VALUE (*)(VALUE)' (aka 'unsigned long (*)(unsigned long)') [-Wincompatible-pointer-types]
+  size = rb_rescue(write_check, (VALUE)args, write_failed, 0);
+                   ^~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/iterator.h:50:24: note: passing argument to parameter here
+VALUE rb_rescue(VALUE(*)(VALUE),VALUE,VALUE(*)(VALUE,VALUE),VALUE);
+                       ^
+xml_io.c:46:46: warning: incompatible pointer types passing 'VALUE (void)' (aka 'unsigned long (void)') to parameter of type 'VALUE (*)(VALUE, VALUE)' (aka 'unsigned long (*)(unsigned long, unsigned long)') [-Wincompatible-pointer-types]
+  size = rb_rescue(write_check, (VALUE)args, write_failed, 0);
+                                             ^~~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/iterator.h:50:46: note: passing argument to parameter here
+VALUE rb_rescue(VALUE(*)(VALUE),VALUE,VALUE(*)(VALUE,VALUE),VALUE);
+                                             ^
+6 warnings generated.
+compiling xml_libxml2_hacks.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+1 warning generated.
+compiling xml_namespace.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_namespace.c:1:
+In file included from ./xml_namespace.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_namespace.c:67:49: warning: incompatible pointer types passing 'struct _xmlNs *' to parameter of type 'xmlNodePtr' (aka 'struct _xmlNode *') [-Wincompatible-pointer-types]
+  return (node->next && ! Nokogiri_namespace_eh(node->next));
+                                                ^~~~~~~~~~
+xml_namespace.c:27:38: note: passing argument to parameter 'node' here
+int Nokogiri_namespace_eh(xmlNodePtr node)
+                                     ^
+3 warnings generated.
+compiling xml_node.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_node.c:1:
+In file included from ./xml_node.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_node.c:170:15: warning: 14 enumeration values not handled in switch: 'XML_ATTRIBUTE_NODE', 'XML_ENTITY_NODE', 'XML_DOCUMENT_NODE'... [-Wswitch]
+      switch (reparentee->type) {
+              ^
+xml_node.c:170:15: note: add missing switch cases
+      switch (reparentee->type) {
+              ^
+xml_node.c:188:15: warning: 15 enumeration values not handled in switch: 'XML_ATTRIBUTE_NODE', 'XML_ENTITY_NODE', 'XML_DOCUMENT_NODE'... [-Wswitch]
+      switch (reparentee->type) {
+              ^
+xml_node.c:188:15: note: add missing switch cases
+      switch (reparentee->type) {
+              ^
+xml_node.c:199:15: warning: 19 enumeration values not handled in switch: 'XML_ELEMENT_NODE', 'XML_ATTRIBUTE_NODE', 'XML_CDATA_SECTION_NODE'... [-Wswitch]
+      switch (reparentee->type) {
+              ^
+xml_node.c:199:15: note: add missing switch cases
+      switch (reparentee->type) {
+              ^
+xml_node.c:167:13: warning: 14 enumeration values not handled in switch: 'XML_CDATA_SECTION_NODE', 'XML_ENTITY_NODE', 'XML_PI_NODE'... [-Wswitch]
+    switch (parent->type) {
+            ^
+xml_node.c:167:13: note: add missing switch cases
+    switch (parent->type) {
+            ^
+xml_node.c:346:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)(node));
+         ~~~~~~~ ^~~~~~~~~~~~
+xml_node.c:1036:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)node->type);
+         ~~~~~~~ ^~~~~~~~~~~~~~~~
+xml_node.c:1263:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM(xmlGetLineNo(node));
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~~
+xml_node.c:1376:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)xmlXPathCmpNodes(other, node));
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+10 warnings generated.
+compiling xml_node_set.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_node_set.c:1:
+In file included from ./xml_node_set.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_node_set.c:478:3: warning: incompatible pointer types passing 'VALUE (VALUE, VALUE)' (aka 'unsigned long (unsigned long, unsigned long)') to parameter of type 'VALUE (*)(VALUE)' (aka 'unsigned long (*)(unsigned long)') [-Wincompatible-pointer-types]
+  rb_define_method(klass, "to_a", to_array, 0);
+  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/anyargs.h:287:135: note: expanded from macro 'rb_define_method'
+#define rb_define_method(klass, mid, func, arity)           RBIMPL_ANYARGS_DISPATCH_rb_define_method((arity), (func))((klass), (mid), (func), (arity))
+                                                                                                                                      ^~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/anyargs.h:276:1: note: passing argument to parameter here
+RBIMPL_ANYARGS_DECL(rb_define_method, VALUE, const char *)
+^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/anyargs.h:254:72: note: expanded from macro 'RBIMPL_ANYARGS_DECL'
+RBIMPL_ANYARGS_ATTRSET(sym) static void sym ## _00(__VA_ARGS__, VALUE(*)(VALUE), int); \
+                                                                       ^
+3 warnings generated.
+compiling xml_processing_instruction.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_processing_instruction.c:1:
+In file included from ./xml_processing_instruction.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_reader.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_reader.c:1:
+In file included from ./xml_reader.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xml_reader.c:244:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)count);
+         ~~~~~~~ ^~~~~~~~~~~
+xml_reader.c:262:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)depth);
+         ~~~~~~~ ^~~~~~~~~~~
+xml_reader.c:419:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)xmlTextReaderReadState(reader));
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+xml_reader.c:432:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+  return INT2NUM((long)xmlTextReaderNodeType(reader));
+         ~~~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+6 warnings generated.
+compiling xml_relax_ng.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_relax_ng.c:1:
+In file included from ./xml_relax_ng.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_sax_parser.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_sax_parser.c:1:
+In file included from ./xml_sax_parser.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_sax_parser_context.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_sax_parser_context.c:1:
+In file included from ./xml_sax_parser_context.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_sax_push_parser.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_sax_push_parser.c:1:
+In file included from ./xml_sax_push_parser.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_schema.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_schema.c:1:
+In file included from ./xml_schema.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_syntax_error.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_syntax_error.c:1:
+In file included from ./xml_syntax_error.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_text.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_text.c:1:
+In file included from ./xml_text.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xml_xpath_context.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xml_xpath_context.c:1:
+In file included from ./xml_xpath_context.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+2 warnings generated.
+compiling xslt_stylesheet.c
+warning: unknown warning option '-Wmisleading-indentation'; did you mean '-Wbinding-in-condition'? [-Wunknown-warning-option]
+In file included from xslt_stylesheet.c:1:
+In file included from ./xslt_stylesheet.h:4:
+./nokogiri.h:39:11: warning: 'MAYBE_UNUSED' macro redefined [-Wmacro-redefined]
+#  define MAYBE_UNUSED(name) name __attribute__((unused))
+          ^
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/x86_64-darwin19/ruby/config.h:142:9: note: previous definition is here
+#define MAYBE_UNUSED(x) __attribute__ ((__unused__)) x
+        ^
+xslt_stylesheet.c:217:21: warning: incompatible pointer to integer conversion passing 'void *' to parameter of type 'VALUE' (aka 'unsigned long') [-Wint-conversion]
+    Data_Get_Struct(ctxt->style->_private, nokogiriXsltStylesheetTuple,
+                    ^~~~~~~~~~~~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/core/rdata.h:120:53: note: expanded from macro 'Data_Get_Struct'
+    ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                                    ^~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/cast.h:33:29: note: expanded from macro 'RBIMPL_CAST'
+# define RBIMPL_CAST(expr) (expr)
+                            ^~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/core/rdata.h:130:26: note: passing argument to parameter 'obj' here
+rb_data_object_get(VALUE obj)
+                         ^
+xslt_stylesheet.c:230:21: warning: incompatible pointer to integer conversion passing 'void *' to parameter of type 'VALUE' (aka 'unsigned long') [-Wint-conversion]
+    Data_Get_Struct(ctxt->style->_private, nokogiriXsltStylesheetTuple,
+                    ^~~~~~~~~~~~~~~~~~~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/core/rdata.h:120:53: note: expanded from macro 'Data_Get_Struct'
+    ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                                    ^~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/cast.h:33:29: note: expanded from macro 'RBIMPL_CAST'
+# define RBIMPL_CAST(expr) (expr)
+                            ^~~~
+/usr/local/Cellar/ruby/3.0.1/include/ruby-3.0.0/ruby/internal/core/rdata.h:130:26: note: passing argument to parameter 'obj' here
+rb_data_object_get(VALUE obj)
+                         ^
+4 warnings generated.
+linking shared-object nokogiri/nokogiri.bundle
+Cleaning files only used during build.
+
+current directory: /Users/swoolf/Documents/GitHub/swoolf.github.io/vendor/cache/ruby/3.0.0/gems/nokogiri-1.7.2/ext/nokogiri
+make DESTDIR\= install
+/usr/bin/install -c -m 0755 nokogiri.bundle ./.gem.20221215-9947-n83jke/nokogiri
